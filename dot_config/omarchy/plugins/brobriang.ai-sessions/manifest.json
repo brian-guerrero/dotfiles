@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "brobriang.ai-sessions",
+  "name": "AI Sessions",
+  "version": "1.0.0",
+  "author": "brobriang",
+  "description": "Lists the sessions of the AI clients you choose and jumps to them",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "AI Sessions",
+    "description": "Lists the sessions of the AI clients you choose and jumps to them",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "brobriang.pods",
+  "name": "Pods",
+  "version": "1.0.0",
+  "author": "brobriang",
+  "description": "Start, stop, restart and edit Podman pods and containers, or have an agent make one",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Pods",
+    "description": "Start, stop, restart and edit Podman pods and containers, or have an agent make one",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

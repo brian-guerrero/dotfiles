@@ -4,7 +4,7 @@
 
 [core]
     editor = code --wait
-    autocrlf = true
+    autocrlf = {{ if eq .chezmoi.os "windows" }}true{{ else }}input{{ end }}
 
 [alias]
     # Basic shortcuts
@@ -59,3 +59,12 @@
 
 [color]
     ui = auto
+{{- if eq .chezmoi.os "linux" }}
+
+[credential "https://github.com"]
+    helper =
+    helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+    helper =
+    helper = !/usr/bin/gh auth git-credential
+{{- end }}
