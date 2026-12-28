@@ -1,10 +1,19 @@
 README.md
 .hermes
 OneDrive
+**/__pycache__
 
 {{ if eq .chezmoi.os "windows" }}
+.config/ghostty
 .config/ghostty/**
+.config/herdr
 .config/herdr/**
+.config/hypr
+.config/hypr/**
+.config/nvim
+.config/nvim/**
+.config/omarchy
+.config/omarchy/**
+.config/powershell
 .config/powershell/**
-.tmux.conf
 {{ end }}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "brobriang.syncthing",
+  "name": "Syncthing",
+  "version": "1.0.0",
+  "author": "brobriang",
+  "description": "Shows what Syncthing is doing, with its folders and devices on click",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Syncthing",
+    "description": "Shows what Syncthing is doing, with its folders and devices on click",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
